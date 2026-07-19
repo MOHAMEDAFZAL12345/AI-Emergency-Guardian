@@ -37,7 +37,8 @@
           "imageWidth": 76
         }
       ],
-      "@react-native-voice/voice"
+      "@react-native-voice/voice",
+      "expo-build-properties"
     ],
     "experiments": {
       "typedRoutes": true,
