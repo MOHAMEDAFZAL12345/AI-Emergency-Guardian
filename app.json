@@ -8,7 +8,8 @@
     "scheme": "emergencyguardian",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.afzal-567.EmergencyGuardian"
     },
     "android": {
       "adaptiveIcon": {
@@ -29,6 +30,7 @@
     },
     "plugins": [
       "expo-router",
+      "./withManifestFix.js",
       [
         "expo-splash-screen",
         {
