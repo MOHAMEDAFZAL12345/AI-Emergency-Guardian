@@ -1,56 +1,93 @@
-# Welcome to your Expo app 👋
+# 🚨 AI Emergency Guardian
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 📱 Project Overview
 
-## Get started
+AI Emergency Guardian is a React Native mobile application developed using Expo. It helps users during emergency situations by automatically detecting accidents or dangerous situations and quickly alerting emergency contacts with the user's live location.
 
-1. Install dependencies
+This project was developed as a final-year Computer Science Engineering (AI & ML) project.
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+## ✨ Features
 
-   ```bash
-   npx expo start
-   ```
+- 🚨 SOS Emergency Alert
+- 📍 Live GPS Location Sharing
+- 📞 Automatic Emergency Calling
+- 💬 SMS Alert to Emergency Contacts
+- 📳 Shake Detection
+- 💥 Impact Detection
+- 🎤 Voice Emergency Detection
+- ⏳ False Alarm Countdown
+- ⚙️ Emergency Contact Management
+- 🔔 Monitoring ON/OFF Switch
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🛠 Technologies Used
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- React Native
+- Expo SDK 54
+- TypeScript
+- Expo Router
+- AsyncStorage
+- Expo Location
+- Expo SMS
+- Expo Speech Recognition
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 📂 Project Structure
+
+- src/
+- assets/
+- android/
+- ios/
+- components/
+
+---
+
+## 🚀 Installation
 
 ```bash
-npm run reset-project
+git clone https://github.com/MOHAMEDAFZAL12345/AI-Emergency-Guardian.git
+
+cd AI-Emergency-Guardian
+
+npm install
+
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 📱 How It Works
 
-### Other setup steps
+1. User enables monitoring.
+2. The app listens for emergency situations.
+3. If a shake, impact, or emergency voice command is detected:
+   - Sends an SOS SMS.
+   - Shares the user's GPS location.
+   - Calls the first emergency contact.
+4. The user can cancel the alert during the countdown if it is a false alarm.
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+---
 
-## Learn more
+## 🎯 Future Improvements
 
-To learn more about developing your project with Expo, look at the following resources:
+- AI accident prediction
+- Cloud backup
+- Smartwatch integration
+- Hospital notification
+- Police and ambulance integration
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## 👨‍💻 Developer
 
-Join our community of developers creating universal apps.
+**Mohamed Afzal**
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+BE Computer Science Engineering (AI & ML)
+
+---
+
+## 📄 License
+
+This project is developed for educational purposes.
