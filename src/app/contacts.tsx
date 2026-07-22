@@ -1,12 +1,13 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import React, { useEffect, useState } from "react";
 import {
-    FlatList,
-    StyleSheet,
-    Text,
-    TextInput,
-    TouchableOpacity,
-    View,
+  Alert,
+  FlatList,
+  StyleSheet,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  View,
 } from "react-native";
 
 type Contact = { id: string; name: string; phone: string };
@@ -47,6 +48,24 @@ export default function ContactsScreen() {
     setName("");
     setPhone("");
   };
+  const deleteContact = (id: string) => {
+    Alert.alert(
+      "Delete Contact",
+      "Are you sure you want to delete this contact?",
+      [
+        { text: "Cancel", style: "cancel" },
+        {
+          text: "Delete",
+          style: "destructive",
+          onPress: async () => {
+            const updated = contacts.filter((contact) => contact.id !== id);
+            setContacts(updated);
+            await saveContacts(updated);
+          },
+        },
+      ],
+    );
+  };
 
   return (
     <View style={styles.container}>
@@ -76,8 +95,16 @@ export default function ContactsScreen() {
         style={{ marginTop: 20, width: "100%" }}
         renderItem={({ item }) => (
           <View style={styles.contactRow}>
-            <Text style={styles.contactName}>{item.name}</Text>
-            <Text style={styles.contactPhone}>{item.phone}</Text>
+            <View>
+              <Text style={styles.contactName}>{item.name}</Text>
+              <Text style={styles.contactPhone}>{item.phone}</Text>
+            </View>
+
+            <TouchableOpacity onPress={() => deleteContact(item.id)}>
+              <Text style={{ color: "red", fontWeight: "bold", fontSize: 18 }}>
+                🗑 Delete
+              </Text>
+            </TouchableOpacity>
           </View>
         )}
         ListEmptyComponent={
